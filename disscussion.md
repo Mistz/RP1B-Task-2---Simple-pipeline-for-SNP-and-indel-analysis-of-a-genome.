@@ -20,7 +20,7 @@ I wrote about ~80% of code and ran all the core pipeline and validation notebook
 - Debugging  Error Troubleshooting:
 - Diagnosed a NameError in the Task 1 validation notebook caused by calling score() before its function definition cell had been executed.
 - fixing minimap2 and samtools header disagrements in task 1
-- Troubleshooted the ncurses: cannot initialize terminal type ($TERM="xterm-256color") error when launching samtools tview 
+- Troubleshooted the ncurses: cannot initialize terminal type ($TERM="xterm-256color") error when launching samtools tview (nothing worked, ive assumed its due to the older version of bwa, used varcall env to use tview)
 - environment version requirements, bwa v0.7.12 in varcall which used v0.7.17, switched to new envirment when i wasnt able to switch version in varcall.
 - helped write code in:
 - auto file detection loop
