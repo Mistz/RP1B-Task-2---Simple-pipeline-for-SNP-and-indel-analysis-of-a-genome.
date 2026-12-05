@@ -3,6 +3,10 @@ WARNING!!!! please use cmd given in terminal as new version of bwa does not work
 2. conda create -n rrap -c conda-forge -c bioconda minimap2 samtools bcftools snippy "bwa=0.7.17" 
 3. change kernel in python notebook to rrap
 
+WARNING!!!!
+Samtools tview is broken in the enviroment given i had to use varcall env as i didnt have way to fix the issue
+conda create -y -n varcall minimap2 samtools bcftools bedtools
+
 part 1 - home/jovyan/zam/Task_2 contains results and code aswell as all other files produced (REAL-Read-Auto-Pipline file is part2)
 validation and random mutation code 
 the code is in the file Named validation-code.ipynb (IN THE CODE FILE)
