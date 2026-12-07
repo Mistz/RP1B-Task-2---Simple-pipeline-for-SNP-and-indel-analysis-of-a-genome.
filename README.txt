@@ -8,7 +8,7 @@ Samtools tview is broken in the enviroment given i had to use varcall env as i d
 conda create -y -n varcall minimap2 samtools bcftools bedtools
 
 
-part 1 - home/jovyan/zam/Task_2 contains results and code aswell as all other files produced (REAL-Read-Auto-Pipline file is part2)
+part 1 - shared-team/SL50188A/task2_submissions/lukeelliott/Task_2 contains results and code aswell as all other files produced (REAL-Read-Auto-Pipline file is part2)
 validation and random mutation code 
 the code is in the file Named validation-code.ipynb (IN THE CODE FILE)
 current setup only works with given datasets EcoliK12-MG and NC_037282.1 (can be directed to other files via changing path to file) 
@@ -24,7 +24,7 @@ output will produce a scoring table the variant calls against the truth report
 
 
 
-Part 2 - /home/jovyan/zam/Task_2/REAL-Read-Auto-Pipeline contains results and code aswell as all other files produced
+Part 2 - shared-team/SL50188A/task2_submissions/lukeelliott/Task_2/REAL-Read-Auto-Pipeline contains results and code aswell as all other files produced
 Pipeline of bcftools and snippy
 code file is named RRAP.ipynb
 to run code in a working state 
