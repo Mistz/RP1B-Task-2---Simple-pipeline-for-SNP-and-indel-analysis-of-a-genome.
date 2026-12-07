@@ -7,6 +7,7 @@ WARNING!!!!
 Samtools tview is broken in the enviroment given i had to use varcall env as i didnt have way to fix the issue
 conda create -y -n varcall minimap2 samtools bcftools bedtools
 
+
 part 1 - home/jovyan/zam/Task_2 contains results and code aswell as all other files produced (REAL-Read-Auto-Pipline file is part2)
 validation and random mutation code 
 the code is in the file Named validation-code.ipynb (IN THE CODE FILE)
@@ -37,5 +38,7 @@ Run cell 2
 WAIT 3-5 mins may take longer
 name of output files will have the same prefix as input 
 output will give files of each callers own .vcf with a combined .vcf and a combined score.txt 
+
+)Results for paired end are in folder SRR25083113 PAIRED RUN DATA)
 
 Disscusion is in file disscusion.md
